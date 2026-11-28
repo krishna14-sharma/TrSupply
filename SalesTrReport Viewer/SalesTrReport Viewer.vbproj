@@ -1,0 +1,712 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="12.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{7A41DCB1-23E9-4F9A-AB76-2F53EFFCDCCA}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>SalesTrReport_Viewer.My.MyApplication</StartupObject>
+    <RootNamespace>SalesTrReport_Viewer</RootNamespace>
+    <AssemblyName>SalesTrReport Viewer</AssemblyName>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.5.1</TargetFrameworkVersion>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>d5afce77</NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>SalesTrReport Viewer.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>SalesTrReport Viewer.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Gemini_Generated_Image_ihri8vihri8vihri.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FireSharp, Version=2.0.3.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\FireSharp.2.0.4\lib\portable-net45+sl5+wp8+win8\FireSharp.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=11.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="Microsoft.Threading.Tasks, Version=1.0.12.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.Async.1.0.168\lib\net40\Microsoft.Threading.Tasks.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Threading.Tasks.Extensions, Version=1.0.12.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.Async.1.0.168\lib\net40\Microsoft.Threading.Tasks.Extensions.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Threading.Tasks.Extensions.Desktop, Version=1.0.168.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.Async.1.0.168\lib\net40\Microsoft.Threading.Tasks.Extensions.Desktop.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.6.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Net.Http.Extensions, Version=2.2.28.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Net.Http.2.2.28\lib\net45\System.Net.Http.Extensions.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Net.Http.Primitives, Version=4.2.28.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Net.Http.2.2.28\lib\net45\System.Net.Http.Primitives.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Windows\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AreaWiseDs.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AreaWiseDs.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CrAreaWiseTrReport.vb">
+      <DependentUpon>CrAreaWiseTrReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="CrDailyTrReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrDailyTrReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrDemandEntryReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrDemandEntryReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrHatchSupplyReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrHatchSupplyReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrSupplyReport1.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrSupplyReport1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport1.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport2.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cr_VireTr.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cr_VireTr.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataSet1.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsDemandEntry.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsDemandEntry.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsHatchSupplyReport.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsHatchSupplyReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsScheduleRate.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsScheduleRate.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsSupplyReport.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsSupplyReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Expense\frmEditExpense1.Designer.vb">
+      <DependentUpon>frmEditExpense1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Expense\frmEditExpense1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expense\frmEditExpenses.Designer.vb">
+      <DependentUpon>frmEditExpenses.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Expense\frmEditExpenses.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expense\frmExpenseReport.Designer.vb">
+      <DependentUpon>frmExpenseReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Expense\frmExpenseReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expense\frmExpensesPostToAccounts.Designer.vb">
+      <DependentUpon>frmExpensesPostToAccounts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Expense\frmExpensesPostToAccounts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expense\Reports\CrExpreport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrExpreport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Expense\Reports\expreport.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>expreport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSupply.Designer.vb">
+      <DependentUpon>FormSupply.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormSupply.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAreaWisePhotoViewer.Designer.vb">
+      <DependentUpon>frmAreaWisePhotoViewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAreaWisePhotoViewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAreaWiseReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAreaWiseReport.Designer.vb">
+      <DependentUpon>FrmAreaWiseReport.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAreaWiseReportDetails.Designer.vb">
+      <DependentUpon>frmAreaWiseReportDetails.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAreaWiseReportDetails.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCashRepoGreatthantwoolakh.Designer.vb">
+      <DependentUpon>frmCashRepoGreatthantwoolakh.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCashRepoGreatthantwoolakh.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDailyTrReport.Designer.vb">
+      <DependentUpon>frmDailyTrReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDailyTrReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDemandEntryReport.Designer.vb">
+      <DependentUpon>frmDemandEntryReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDemandEntryReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDMPosting.Designer.vb">
+      <DependentUpon>frmDMPosting.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDMPosting.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditDemandData.Designer.vb">
+      <DependentUpon>frmEditDemandData.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditDemandData.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditSupply.Designer.vb">
+      <DependentUpon>frmEditSupply.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditSupply.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditTR.Designer.vb">
+      <DependentUpon>frmEditTR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditTR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGenerateCustomerHead.Designer.vb">
+      <DependentUpon>frmGenerateCustomerHead.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmGenerateCustomerHead.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmHatchSupplyReport.Designer.vb">
+      <DependentUpon>frmHatchSupplyReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmHatchSupplyReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmImagesFromFireBase.Designer.vb">
+      <DependentUpon>frmImagesFromFireBase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmImagesFromFireBase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.vb">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMDI.Designer.vb">
+      <DependentUpon>FrmMDI.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMDI.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDIViewe.Designer.vb">
+      <DependentUpon>frmMDIViewe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDIViewe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPostToAccounts.Designer.vb">
+      <DependentUpon>frmPostToAccounts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPostToAccounts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPostToAccountscashTR.Designer.vb">
+      <DependentUpon>frmPostToAccountscashTR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPostToAccountscashTR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmScheduleRateReport.Designer.vb">
+      <DependentUpon>frmScheduleRateReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmScheduleRateReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSearchTrbyVoucher.Designer.vb">
+      <DependentUpon>frmSearchTrbyVoucher.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSearchTrbyVoucher.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSupplyReportDetails.Designer.vb">
+      <DependentUpon>frmSupplyReportDetails.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSupplyReportDetails.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmViewUploadedPhoto.Designer.vb">
+      <DependentUpon>frmViewUploadedPhoto.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmViewUploadedPhoto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GMod.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="schedule\CrRepSchedule.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrRepSchedule.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="schedule\CrRepSheduleDrCr.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrRepSheduleDrCr.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="schedule\DataSetdrcdr.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetdrcdr.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="schedule\frmHatchReport.Designer.vb">
+      <DependentUpon>frmHatchReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="schedule\frmHatchReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="schedule\frmHatchReportWihtBalance.Designer.vb">
+      <DependentUpon>frmHatchReportWihtBalance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="schedule\frmHatchReportWihtBalance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserImage.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CrAreaWiseTrReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrAreaWiseTrReport2.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrDailyTrReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrDailyTrReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrDemandEntryReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrDemandEntryReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrHatchSupplyReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrHatchSupplyReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrSupplyReport1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrSupplyReport1.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport2.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cr_VireTr.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cr_VireTr.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expense\frmEditExpense1.resx">
+      <DependentUpon>frmEditExpense1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expense\frmEditExpenses.resx">
+      <DependentUpon>frmEditExpenses.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expense\frmExpenseReport.resx">
+      <DependentUpon>frmExpenseReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expense\frmExpensesPostToAccounts.resx">
+      <DependentUpon>frmExpensesPostToAccounts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expense\Reports\CrExpreport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrExpreport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSupply.resx">
+      <DependentUpon>FormSupply.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAreaWisePhotoViewer.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmAreaWisePhotoViewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAreaWiseReport.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>FrmAreaWiseReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAreaWiseReportDetails.resx">
+      <DependentUpon>frmAreaWiseReportDetails.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCashRepoGreatthantwoolakh.resx">
+      <DependentUpon>frmCashRepoGreatthantwoolakh.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDailyTrReport.resx">
+      <DependentUpon>frmDailyTrReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDemandEntryReport.resx">
+      <DependentUpon>frmDemandEntryReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDMPosting.resx">
+      <DependentUpon>frmDMPosting.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditDemandData.resx">
+      <DependentUpon>frmEditDemandData.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditSupply.resx">
+      <DependentUpon>frmEditSupply.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditTR.resx">
+      <DependentUpon>frmEditTR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGenerateCustomerHead.resx">
+      <DependentUpon>frmGenerateCustomerHead.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmHatchSupplyReport.resx">
+      <DependentUpon>frmHatchSupplyReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmImagesFromFireBase.resx">
+      <DependentUpon>frmImagesFromFireBase.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMDI.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>FrmMDI.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDIViewe.resx">
+      <DependentUpon>frmMDIViewe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPostToAccounts.resx">
+      <DependentUpon>frmPostToAccounts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPostToAccountscashTR.resx">
+      <DependentUpon>frmPostToAccountscashTR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmScheduleRateReport.resx">
+      <DependentUpon>frmScheduleRateReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSearchTrbyVoucher.resx">
+      <DependentUpon>frmSearchTrbyVoucher.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSupplyReportDetails.resx">
+      <DependentUpon>frmSupplyReportDetails.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmViewUploadedPhoto.resx">
+      <DependentUpon>frmViewUploadedPhoto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="schedule\CrRepSchedule.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrRepSchedule.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="schedule\CrRepSheduleDrCr.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrRepSheduleDrCr.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="schedule\frmHatchReport.resx">
+      <DependentUpon>frmHatchReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="schedule\frmHatchReportWihtBalance.resx">
+      <DependentUpon>frmHatchReportWihtBalance.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="AreaWiseDs.xsc">
+      <DependentUpon>AreaWiseDs.xsd</DependentUpon>
+    </None>
+    <None Include="AreaWiseDs.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>AreaWiseDs.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="AreaWiseDs.xss">
+      <DependentUpon>AreaWiseDs.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="dsDemandEntry.xsc">
+      <DependentUpon>dsDemandEntry.xsd</DependentUpon>
+    </None>
+    <None Include="dsDemandEntry.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsDemandEntry.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="dsDemandEntry.xss">
+      <DependentUpon>dsDemandEntry.xsd</DependentUpon>
+    </None>
+    <None Include="dsHatchSupplyReport.xsc">
+      <DependentUpon>dsHatchSupplyReport.xsd</DependentUpon>
+    </None>
+    <None Include="dsHatchSupplyReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsHatchSupplyReport.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="dsHatchSupplyReport.xss">
+      <DependentUpon>dsHatchSupplyReport.xsd</DependentUpon>
+    </None>
+    <None Include="dsScheduleRate.xsc">
+      <DependentUpon>dsScheduleRate.xsd</DependentUpon>
+    </None>
+    <None Include="dsScheduleRate.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsScheduleRate.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="dsScheduleRate.xss">
+      <DependentUpon>dsScheduleRate.xsd</DependentUpon>
+    </None>
+    <None Include="dsSupplyReport.xsc">
+      <DependentUpon>dsSupplyReport.xsd</DependentUpon>
+    </None>
+    <None Include="dsSupplyReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsSupplyReport.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="dsSupplyReport.xss">
+      <DependentUpon>dsSupplyReport.xsd</DependentUpon>
+    </None>
+    <None Include="Expense\Reports\expreport.xsc">
+      <DependentUpon>expreport.xsd</DependentUpon>
+    </None>
+    <None Include="Expense\Reports\expreport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>expreport.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Expense\Reports\expreport.xss">
+      <DependentUpon>expreport.xsd</DependentUpon>
+    </None>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="schedule\DataSetdrcdr.xsc">
+      <DependentUpon>DataSetdrcdr.xsd</DependentUpon>
+    </None>
+    <None Include="schedule\DataSetdrcdr.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetdrcdr.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="schedule\DataSetdrcdr.xss">
+      <DependentUpon>DataSetdrcdr.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Resources\13.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Gemini_Generated_Image_ihri8vihri8vihri.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <Import Project="..\packages\Microsoft.Bcl.Build.1.0.21\build\Microsoft.Bcl.Build.targets" Condition="Exists('..\packages\Microsoft.Bcl.Build.1.0.21\build\Microsoft.Bcl.Build.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Enable NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.Bcl.Build.1.0.21\build\Microsoft.Bcl.Build.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.Bcl.Build.1.0.21\build\Microsoft.Bcl.Build.targets'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

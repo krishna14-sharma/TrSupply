@@ -1,0 +1,310 @@
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.pdb
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.xml
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Form1.resources
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FormSupply.resources
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWisePhotoViewer.resources
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmAreaWiseReport.resources
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmLogin.resources
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmMDI.resources
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmPostToAccounts.resources
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Resources.resources
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbproj.GenerateResource.Cache
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.exe
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.xml
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.pdb
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbprojResolveAssemblyReference.cache
+C:\Users\windows-10\Desktop\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmViewUploadedPhoto.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.exe
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.xml
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.pdb
+F:\My New Project 2\Backup\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe
+F:\My New Project 2\Backup\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.pdb
+F:\My New Project 2\Backup\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.xml
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbprojResolveAssemblyReference.cache
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Form1.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FormSupply.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWisePhotoViewer.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmAreaWiseReport.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWiseReportDetails.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmLogin.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmMDI.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmPostToAccounts.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmViewUploadedPhoto.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Resources.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbproj.GenerateResource.Cache
+F:\My New Project 2\Backup\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe.config
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSupplyReportDetails.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDemandEntryReport.resources
+F:\My New Project 2\Backup\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchSupplyReport.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe.config
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.pdb
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.xml
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Form1.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FormSupply.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWisePhotoViewer.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmAreaWiseReport.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWiseReportDetails.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDemandEntryReport.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchSupplyReport.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmLogin.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmMDI.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmPostToAccounts.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSupplyReportDetails.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmViewUploadedPhoto.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Resources.resources
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbproj.GenerateResource.Cache
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.exe
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.xml
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.pdb
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbprojResolveAssemblyReference.cache
+F:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmScheduleRateReport.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe.config
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.exe
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.xml
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.pdb
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.pdb
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.xml
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbprojResolveAssemblyReference.cache
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Form1.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FormSupply.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWisePhotoViewer.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmAreaWiseReport.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWiseReportDetails.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDemandEntryReport.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchSupplyReport.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmLogin.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmMDI.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmPostToAccounts.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmScheduleRateReport.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSupplyReportDetails.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmViewUploadedPhoto.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Resources.resources
+E:\My New Project 2\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbproj.GenerateResource.Cache
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe.config
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.exe
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.xml
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.pdb
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbprojResolveAssemblyReference.cache
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Form1.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FormSupply.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWisePhotoViewer.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmAreaWiseReport.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWiseReportDetails.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDemandEntryReport.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchSupplyReport.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmLogin.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmMDI.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmPostToAccounts.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmScheduleRateReport.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSupplyReportDetails.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmViewUploadedPhoto.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Resources.resources
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbproj.GenerateResource.Cache
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.pdb
+E:\Phoenix Prog VS2013\TR Data Software\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.xml
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe.config
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.pdb
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.xml
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\FireSharp.dll
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.dll
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.Desktop.dll
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.dll
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\Newtonsoft.Json.dll
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Extensions.dll
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Primitives.dll
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.xml
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.xml
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.Desktop.xml
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\Newtonsoft.Json.xml
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Extensions.xml
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Primitives.xml
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpenses1.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditExpenses.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpenseReport.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpensesPostToAccounts.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Form1.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FormSupply.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWisePhotoViewer.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmAreaWiseReport.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWiseReportDetails.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDemandEntryReport.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDMPosting.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditSupply.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditTR.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmGenerateCustomerHead.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchSupplyReport.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmImagesFromFireBase.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmLogin.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmMDI.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmposttoaccounts.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmPostToAccountsCashTR.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmScheduleRateReport.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSearchTrbyVoucher.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSupplyReportDetails.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmViewUploadedPhoto.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Resources.resources
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbproj.GenerateResource.Cache
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.exe
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.xml
+E:\PhoenixGitRepo\TrSupply\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.pdb
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe.config
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.exe
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.xml
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.pdb
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.pdb
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.xml
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\FireSharp.dll
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.dll
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.Desktop.dll
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.dll
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Newtonsoft.Json.dll
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Extensions.dll
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Primitives.dll
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.xml
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.xml
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.Desktop.xml
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Newtonsoft.Json.xml
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Extensions.xml
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Primitives.xml
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbprojResolveAssemblyReference.cache
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpenses1.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditExpenses.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpenseReport.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpensesPostToAccounts.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Form1.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FormSupply.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWisePhotoViewer.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmAreaWiseReport.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWiseReportDetails.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDemandEntryReport.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDMPosting.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditSupply.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditTR.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmGenerateCustomerHead.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchSupplyReport.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmImagesFromFireBase.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmLogin.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmMDI.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmposttoaccounts.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmPostToAccountsCashTR.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmScheduleRateReport.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSearchTrbyVoucher.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSupplyReportDetails.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmViewUploadedPhoto.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Resources.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbproj.GenerateResource.Cache
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmMDIViewe.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDailyTrReport.resources
+E:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmCashRepoGreatthantwoolakh.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe.config
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.exe
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.xml
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.pdb
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbprojResolveAssemblyReference.cache
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpenses1.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditExpenses.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpenseReport.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpensesPostToAccounts.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Form1.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FormSupply.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWisePhotoViewer.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmAreaWiseReport.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWiseReportDetails.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmCashRepoGreatthantwoolakh.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDailyTrReport.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDemandEntryReport.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDMPosting.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditSupply.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditTR.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmGenerateCustomerHead.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchSupplyReport.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmImagesFromFireBase.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmLogin.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmMDI.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmMDIViewe.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmposttoaccounts.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmPostToAccountsCashTR.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmScheduleRateReport.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSearchTrbyVoucher.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSupplyReportDetails.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmViewUploadedPhoto.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Resources.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbproj.GenerateResource.Cache
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.pdb
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.xml
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\FireSharp.dll
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.dll
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.Desktop.dll
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.dll
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Newtonsoft.Json.dll
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Extensions.dll
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Primitives.dll
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.xml
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.xml
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.Desktop.xml
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\Newtonsoft.Json.xml
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Extensions.xml
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Primitives.xml
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditDemandData.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchReport.resources
+D:\RepoGitHub\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchReportWihtBalance.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe.config
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.exe
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.xml
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.pdb
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.exe
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.pdb
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\SalesTrReport Viewer.xml
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\FireSharp.dll
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.dll
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.Desktop.dll
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.dll
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Extensions.dll
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Primitives.dll
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.xml
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.xml
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\Microsoft.Threading.Tasks.Extensions.Desktop.xml
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Extensions.xml
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\bin\Debug\System.Net.Http.Primitives.xml
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbprojResolveAssemblyReference.cache
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpenses1.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditExpenses.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpenseReport.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmExpensesPostToAccounts.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Form1.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FormSupply.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWisePhotoViewer.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmAreaWiseReport.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmAreaWiseReportDetails.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmCashRepoGreatthantwoolakh.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDailyTrReport.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDemandEntryReport.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmDMPosting.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditDemandData.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditSupply.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmEditTR.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmGenerateCustomerHead.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchSupplyReport.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmImagesFromFireBase.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmLogin.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.FrmMDI.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmMDIViewe.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmposttoaccounts.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmPostToAccountsCashTR.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmScheduleRateReport.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSearchTrbyVoucher.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmSupplyReportDetails.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmViewUploadedPhoto.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.Resources.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchReport.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport_Viewer.frmHatchReportWihtBalance.resources
+C:\Users\Administrator\Downloads\TrSupply\SalesTrReport Viewer\obj\Debug\SalesTrReport Viewer.vbproj.GenerateResource.Cache

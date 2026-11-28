@@ -1,0 +1,462 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+SalesTrReportViewer
+</name>
+</assembly>
+<members>
+<member name="T:SalesTrReport_Viewer.expreport.AreaExpenseDataDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.expreport.AreaExpenseDataRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.expreport.AreaExpenseDataRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:SalesTrReport_Viewer.expreport">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.expreportTableAdapters.AreaExpenseDataTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.expreportTableAdapters.TableAdapterManager.UpdateUpdatedRows(SalesTrReport_Viewer.expreport,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.expreportTableAdapters.TableAdapterManager.UpdateInsertedRows(SalesTrReport_Viewer.expreport,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.expreportTableAdapters.TableAdapterManager.UpdateDeletedRows(SalesTrReport_Viewer.expreport,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.expreportTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:SalesTrReport_Viewer.expreportTableAdapters.TableAdapterManager.UpdateAll(SalesTrReport_Viewer.expreport)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.expreportTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:SalesTrReport_Viewer.expreportTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:SalesTrReport_Viewer.expreportTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsHatchSupplyReport.Area_Hatchery_EntryDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsHatchSupplyReport.Area_Hatchery_EntryRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsHatchSupplyReport.Area_Hatchery_EntryRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsHatchSupplyReport">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsHatchSupplyReportTableAdapters.Area_Hatchery_EntryTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsHatchSupplyReportTableAdapters.TableAdapterManager.UpdateUpdatedRows(SalesTrReport_Viewer.dsHatchSupplyReport,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsHatchSupplyReportTableAdapters.TableAdapterManager.UpdateInsertedRows(SalesTrReport_Viewer.dsHatchSupplyReport,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsHatchSupplyReportTableAdapters.TableAdapterManager.UpdateDeletedRows(SalesTrReport_Viewer.dsHatchSupplyReport,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsHatchSupplyReportTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsHatchSupplyReportTableAdapters.TableAdapterManager.UpdateAll(SalesTrReport_Viewer.dsHatchSupplyReport)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsHatchSupplyReportTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsHatchSupplyReportTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsHatchSupplyReportTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsScheduleRate.Chicks_RateDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsScheduleRate.Chicks_RateRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsScheduleRate.Chicks_RateRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsScheduleRate">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsScheduleRateTableAdapters.Chicks_RateTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsScheduleRateTableAdapters.TableAdapterManager.UpdateUpdatedRows(SalesTrReport_Viewer.dsScheduleRate,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsScheduleRateTableAdapters.TableAdapterManager.UpdateInsertedRows(SalesTrReport_Viewer.dsScheduleRate,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsScheduleRateTableAdapters.TableAdapterManager.UpdateDeletedRows(SalesTrReport_Viewer.dsScheduleRate,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsScheduleRateTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsScheduleRateTableAdapters.TableAdapterManager.UpdateAll(SalesTrReport_Viewer.dsScheduleRate)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsScheduleRateTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsScheduleRateTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsScheduleRateTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSet1.Area_ImageDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSet1.Area_ImageRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSet1.Area_ImageRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSet1">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSet1TableAdapters.Area_ImageTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.DataSet1TableAdapters.TableAdapterManager.UpdateUpdatedRows(SalesTrReport_Viewer.DataSet1,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.DataSet1TableAdapters.TableAdapterManager.UpdateInsertedRows(SalesTrReport_Viewer.DataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.DataSet1TableAdapters.TableAdapterManager.UpdateDeletedRows(SalesTrReport_Viewer.DataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.DataSet1TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:SalesTrReport_Viewer.DataSet1TableAdapters.TableAdapterManager.UpdateAll(SalesTrReport_Viewer.DataSet1)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSet1TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSet1TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSet1TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:SalesTrReport_Viewer.ThemedForm">
+	<summary>Base class for every form. Applies the application theme just before the form is shown.</summary>
+</member><member name="M:SalesTrReport_Viewer.ThemeManager.ApplyTheme(System.Windows.Forms.Form)">
+	<summary>Applies the theme to a form and everything on it.</summary>
+</member><member name="M:SalesTrReport_Viewer.ThemeManager.StyleControl(System.Windows.Forms.Control)">
+	<summary>Styles a single control (and its children). Safe to call more than once.</summary>
+</member><member name="M:SalesTrReport_Viewer.ThemeManager.IsContainer(System.Windows.Forms.Control)">
+	<summary>Only walk into plain layout containers - never into third-party controls
+ (Crystal viewer, WebBrowser, grids) whose internals manage their own look.</summary>
+</member><member name="M:SalesTrReport_Viewer.ThemeManager.FitFontToHeight(System.Drawing.Font,System.Int32)">
+	<summary>Shrinks a font until its line height fits inside a fixed-height strip.</summary>
+</member><member name="T:SalesTrReport_Viewer.ModernToolStripRenderer">
+	<summary>Flat, modern colours for menus, drop-downs, tool bars and status bars.</summary>
+</member><member name="P:SalesTrReport_Viewer.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:SalesTrReport_Viewer.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="P:SalesTrReport_Viewer.My.Resources.Resources._13">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.FrmMDI.RemoveClientEdge(System.Windows.Forms.MdiClient)">
+	<summary>Removes the sunken 3D border Windows draws around the MDI work area.</summary>
+</member><member name="M:SalesTrReport_Viewer.FrmMDI.AutoFitSidebar">
+	<summary>Screens were designed for the full window width. If one is wider than the
+ space left beside the sidebar, hide the sidebar automatically (the ☰ button brings it back).</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSetdrcdr.SheduleDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSetdrcdr.SheduleRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSetdrcdr.SheduleRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSetdrcdr">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSetdrcdrTableAdapters.SheduleTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.DataSetdrcdrTableAdapters.TableAdapterManager.UpdateUpdatedRows(SalesTrReport_Viewer.DataSetdrcdr,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.DataSetdrcdrTableAdapters.TableAdapterManager.UpdateInsertedRows(SalesTrReport_Viewer.DataSetdrcdr,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.DataSetdrcdrTableAdapters.TableAdapterManager.UpdateDeletedRows(SalesTrReport_Viewer.DataSetdrcdr,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.DataSetdrcdrTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:SalesTrReport_Viewer.DataSetdrcdrTableAdapters.TableAdapterManager.UpdateAll(SalesTrReport_Viewer.DataSetdrcdr)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSetdrcdrTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSetdrcdrTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:SalesTrReport_Viewer.DataSetdrcdrTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:SalesTrReport_Viewer.AreaWiseDs.AreaTrDataDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.AreaWiseDs.AreaTrDataRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.AreaWiseDs.AreaTrDataRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:SalesTrReport_Viewer.AreaWiseDs">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.AreaWiseDsTableAdapters.AreaTrDataTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.AreaWiseDsTableAdapters.TableAdapterManager.UpdateUpdatedRows(SalesTrReport_Viewer.AreaWiseDs,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.AreaWiseDsTableAdapters.TableAdapterManager.UpdateInsertedRows(SalesTrReport_Viewer.AreaWiseDs,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.AreaWiseDsTableAdapters.TableAdapterManager.UpdateDeletedRows(SalesTrReport_Viewer.AreaWiseDs,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.AreaWiseDsTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:SalesTrReport_Viewer.AreaWiseDsTableAdapters.TableAdapterManager.UpdateAll(SalesTrReport_Viewer.AreaWiseDs)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.AreaWiseDsTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:SalesTrReport_Viewer.AreaWiseDsTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:SalesTrReport_Viewer.AreaWiseDsTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsSupplyReport.AreaDMDataDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsSupplyReport.AreaDMDataRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsSupplyReport.AreaDMDataRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsSupplyReport">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsSupplyReportTableAdapters.AreaDMDataTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsSupplyReportTableAdapters.TableAdapterManager.UpdateUpdatedRows(SalesTrReport_Viewer.dsSupplyReport,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsSupplyReportTableAdapters.TableAdapterManager.UpdateInsertedRows(SalesTrReport_Viewer.dsSupplyReport,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsSupplyReportTableAdapters.TableAdapterManager.UpdateDeletedRows(SalesTrReport_Viewer.dsSupplyReport,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsSupplyReportTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsSupplyReportTableAdapters.TableAdapterManager.UpdateAll(SalesTrReport_Viewer.dsSupplyReport)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsSupplyReportTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsSupplyReportTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsSupplyReportTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsDemandEntry.AreaDemandDataDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsDemandEntry.AreaDemandDataRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsDemandEntry.AreaDemandDataRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsDemandEntry">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsDemandEntryTableAdapters.AreaDemandDataTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsDemandEntryTableAdapters.TableAdapterManager.UpdateUpdatedRows(SalesTrReport_Viewer.dsDemandEntry,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsDemandEntryTableAdapters.TableAdapterManager.UpdateInsertedRows(SalesTrReport_Viewer.dsDemandEntry,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsDemandEntryTableAdapters.TableAdapterManager.UpdateDeletedRows(SalesTrReport_Viewer.dsDemandEntry,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsDemandEntryTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:SalesTrReport_Viewer.dsDemandEntryTableAdapters.TableAdapterManager.UpdateAll(SalesTrReport_Viewer.dsDemandEntry)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsDemandEntryTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsDemandEntryTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:SalesTrReport_Viewer.dsDemandEntryTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+</members>
+</doc>
